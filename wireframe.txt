@@ -1,0 +1,13 @@
++--------------------------------------+
+|             Weather App              |
+|                                      |
+|  [ Enter a city name      ] [Search] |
+|                                      |
+|            City Name  US             |
+|               [icon]                 |
+|                72°F                  |
+|             clear sky                |
+|                                      |
+| [Feels like] [Hi / Lo] [Humid] [Wind]|
++--------------------------------------+
+          Weather icons credit
